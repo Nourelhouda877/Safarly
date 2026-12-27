@@ -1,7 +1,7 @@
 # Safarly - Projet HTML, CSS, Bootstrap
 
 Site statique de réservation de voyages (agence fictive).
-Projet individuel réalisé par Nourelhouda.
+Projet individuel réalisé par Nour elhouda Berhouma ING-3-J-G.
 
 Ouvrir `index.html`. Une connexion Internet est nécessaire pour charger Bootstrap 4.6.2.
 
