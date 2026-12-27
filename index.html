@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Safarly</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <a class="logo" href="index.html">Safarly</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html" class="actif" aria-current="page">Accueil</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="jumbotron bandeau">
+            <h1 class="display-4">Partez l'esprit léger</h1>
+            <p class="lead">Découvrez la Tunisie : à la mer, à la montagne ou au désert.</p>
+            <a class="btn btn-warning btn-lg" href="reservation.html">Réserver maintenant</a>
+        </section>
+        <div id="diapo" class="carousel slide conteneur" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#diapo" data-slide-to="0" class="active"></li>
+                <li data-target="#diapo" data-slide-to="1"></li>
+                <li data-target="#diapo" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/Sidi_Bou_Said_02.jpg" class="d-block w-100" alt="Sidi Bou Saïd">
+                    <div class="carousel-caption">
+                        <h2>Sidi Bou Saïd</h2>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/AinDrahamPanoramic2.JPG" class="d-block w-100" alt="Aïn Draham">
+                    <div class="carousel-caption">
+                        <h2>Aïn Draham</h2>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/Tunesia__desert_2005.jpg" class="d-block w-100" alt="Douz">
+                    <div class="carousel-caption">
+                        <h2>Douz</h2>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#diapo" role="button" data-slide="prev"><span class="carousel-control-prev-icon"></span><span class="sr-only">Précédent</span></a>
+            <a class="carousel-control-next" href="#diapo" role="button" data-slide="next"><span class="carousel-control-next-icon"></span><span class="sr-only">Suivant</span></a>
+        </div>
+        <section class="conteneur">
+            <h2>Nos coups de cœur</h2>
+            <section class="conteneur">
+            <h2>Découvrez en vidéo</h2>
+            <video class="video" controls poster="images/Tunisie-en-avril-1.jpg">
+                <source src="videos/tunisie.mp4" type="video/mp4">
+                Votre navigateur ne peut pas lire cette vidéo.
+            </video>
+           </section>
+            <div class="grille">
+                <article class="card carte">
+                    <img src="images/Sidi_Bou_Said_02.jpg" class="card-img-top" alt="Paysage : Sidi Bou Saïd">
+                    <div class="card-body">
+                        <h3 class="card-title">Sidi Bou Saïd</h3>
+                        <p class="card-text">Village blanc et bleu face à la mer.</p>
+                        <p class="prix">À partir de 650 DT</p>
+                        <a href="sejour-mer.html" class="btn btn-primary">Voir le séjour</a>
+                    </div>
+                </article>
+                <article class="card carte">
+                    <img src="images/AinDrahamPanoramic2.JPG" class="card-img-top" alt="Paysage : Aïn Draham">
+                    <div class="card-body">
+                        <h3 class="card-title">Aïn Draham</h3>
+                        <p class="card-text">Forêts de chênes-lièges et air frais.</p>
+                        <p class="prix">À partir de 540 DT</p>
+                        <a href="sejour-montagne.html" class="btn btn-primary">Voir le séjour</a>
+                    </div>
+                </article>
+                <article class="card carte">
+                    <img src="images/Tunesia__desert_2005.jpg" class="card-img-top" alt="Paysage : Douz">
+                    <div class="card-body">
+                        <h3 class="card-title">Douz</h3>
+                        <p class="card-text">La porte du Sahara tunisien.</p>
+                        <p class="prix">À partir de 720 DT</p>
+                        <a href="sejour-desert.html" class="btn btn-primary">Voir le séjour</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="pied">
+        <p>&copy; 2026 Safarly - Projet étudiant, agence fictive</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

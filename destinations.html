@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Safarly</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <a class="logo" href="index.html">Safarly</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="destinations.html" class="actif" aria-current="page">Destinations</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="banniere">
+            <h1>Nos destinations</h1>
+            <p>La mer, la montagne ou le désert : à vous de choisir.</p>
+            <a class="btn btn-warning" href="reservation.html">Réserver maintenant</a>
+        </div>
+        <section class="conteneur">
+            <div class="grille">
+                <article class="card carte">
+                    <img src="images/Sidi_Bou_Said_02.jpg" class="card-img-top" alt="Paysage : Sidi Bou Saïd">
+                    <div class="card-body">
+                        <h3 class="card-title">Sidi Bou Saïd</h3>
+                        <p class="card-text">Village blanc et bleu face à la mer.</p>
+                        <p class="prix">À partir de 650 DT</p>
+                        <a href="sejour-mer.html" class="btn btn-primary">Voir le séjour</a>
+                    </div>
+                </article>
+                <article class="card carte">
+                    <img src="images/AinDrahamPanoramic2.JPG" class="card-img-top" alt="Paysage : Aïn Draham">
+                    <div class="card-body">
+                        <h3 class="card-title">Aïn Draham</h3>
+                        <p class="card-text">Forêts de chênes-lièges et air frais.</p>
+                        <p class="prix">À partir de 540 DT</p>
+                        <a href="sejour-montagne.html" class="btn btn-primary">Voir le séjour</a>
+                    </div>
+                </article>
+                <article class="card carte">
+                    <img src="images/Tunesia__desert_2005.jpg" class="card-img-top" alt="Paysage : Douz">
+                    <div class="card-body">
+                        <h3 class="card-title">Douz</h3>
+                        <p class="card-text">La porte du Sahara tunisien.</p>
+                        <p class="prix">À partir de 720 DT</p>
+                        <a href="sejour-desert.html" class="btn btn-primary">Voir le séjour</a>
+                    </div>
+                </article>
+            </div>
+            <h2>Comparer les offres</h2>
+            <table class="tableau">
+                <caption>Prix par personne</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Destination</th>
+                        <th scope="col">Hébergement</th>
+                        <th scope="col">Durée</th>
+                        <th scope="col">Prix</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Destination">Sidi Bou Saïd</td>
+                        <td data-label="Hébergement">Hôtel</td>
+                        <td data-label="Durée">5 jours</td>
+                        <td data-label="Prix">650 DT</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Destination">Aïn Draham</td>
+                        <td data-label="Hébergement">Hôtel</td>
+                        <td data-label="Durée">5 jours</td>
+                        <td data-label="Prix">540 DT</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Destination">Douz</td>
+                        <td data-label="Hébergement">Camping</td>
+                        <td data-label="Durée">5 jours</td>
+                        <td data-label="Prix">720 DT</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer class="pied">
+        <p>&copy; 2026 Safarly - Projet étudiant, agence fictive</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

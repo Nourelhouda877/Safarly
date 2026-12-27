@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Séjour Aïn Draham - Safarly</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <a class="logo" href="index.html">Safarly</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="destinations.html" class="actif" aria-current="page">Destinations</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="conteneur deux-colonnes">
+            <figure>
+                <img src="images/AinDrahamPanoramic2.JPG" alt="Paysage : Aïn Draham">
+                <figcaption>Paysage d'Aïn Draham</figcaption>
+            </figure>
+            <section>
+                <h1>Aïn Draham, 5 jours</h1>
+                <p><strong>540 DT</strong> par personne, petit-déjeuner inclus.</p>
+                <h2>Programme</h2>
+                <ol>
+                    <li>Arrivée et installation</li>
+                    <li>Randonnée en forêt</li>
+                    <li>Ascension guidée</li>
+                    <li>Visite d'une ferme</li>
+                    <li>Départ</li>
+                </ol>
+                <button type="button" class="btn btn-info" data-toggle="modal" data-target="#conditions">Conditions d'annulation</button>
+                <a href="reservation.html" class="btn btn-primary">Réserver</a>
+            </section>
+        </article>
+        <section class="conteneur">
+            <h2>Hébergement : hôtel</h2>
+            <p>Chambre double chauffée dans un hôtel de montagne.</p>
+            <h2>Ce qui est inclus</h2>
+            <ul>
+                <li>4 nuits à l'hôtel</li>
+                <li>Petit-déjeuner chaque matin</li>
+                <li>Randonnée accompagnée</li>
+                <li>Visite d'une ferme</li>
+            </ul>
+            <h2>Non inclus</h2>
+            <p>Le transport jusqu'à la destination, les déjeuners et les dîners.</p>
+            <h2>Meilleure période</h2>
+            <p>Automne et printemps</p>
+            <h2>À mettre dans la valise</h2>
+            <p>Veste chaude, imperméable et chaussures de marche.</p>
+            <h2>En photos</h2>
+            <div class="grille">
+                <figure class="vignette">
+                    <img src="images/Ain_Draham_s_brouillard.JPG" alt="Aïn Draham">
+                    <figcaption>Aïn Draham, photo 1</figcaption>
+                </figure>
+                <figure class="vignette">
+                    <img src="images/Barrage_Kasseb__route_beja-ain_draham.jpg" alt="Aïn Draham">
+                    <figcaption>Aïn Draham, photo 2</figcaption>
+                </figure>
+            </div>
+        </section>
+        <div class="modal fade" id="conditions" tabindex="-1" role="dialog" aria-labelledby="titre-conditions" aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5" id="titre-conditions">Conditions d'annulation</h2>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+                    </div>
+                    <div class="modal-body">Annulation gratuite jusqu'à 7 jours avant le départ (exemple fictif).</div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="pied">
+        <p>&copy; 2026 Safarly - Projet étudiant, agence fictive</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

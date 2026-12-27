@@ -1,0 +1,315 @@
+
+:root {
+    --principal: #3c1f5c;
+    --accent: #ff8a7a;
+    --fond: #faf7ff;
+}
+
+body {
+    background: var(--fond);
+    color: #222;
+}
+a {
+    color: var(--principal);
+}
+
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main {
+    flex: 1;
+}
+
+
+.entete {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: var(--principal);
+}
+.logo {
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.logo:hover {
+    color: var(--accent);
+    text-decoration: none;
+}
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.menu a {
+    display: block;
+    padding: 0.5rem 0.8rem;
+    color: #fff;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+.menu a:hover, .menu a.actif {
+    background: var(--accent);
+    color: #111;
+    text-decoration: none;
+}
+
+
+.btn-primary, .btn-info {
+    background: var(--principal);
+    border-color: var(--principal);
+    color: #fff;
+}
+.btn-primary:hover, .btn-info:hover {
+    background: #5a3485;
+    border-color: #5a3485;
+}
+.btn-warning, .btn-warning:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #111;
+}
+.btn-outline-primary, .btn-outline-secondary {
+    color: var(--principal);
+    border-color: var(--principal);
+}
+.btn-outline-secondary:hover {
+    background: var(--principal);
+    color: #fff;
+}
+.alert-info {
+    background: #e6dcf7;
+    border-color: #cbb8ee;
+    color: var(--principal);
+}
+
+
+.conteneur {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+.etroit {
+    max-width: 600px;
+}
+
+
+.bandeau {
+    text-align: center;
+    border-radius: 0;
+    margin: 0;
+    background: linear-gradient(135deg, #e6dcf7, #ffe0db);
+    animation: apparition 1s ease;
+}
+@keyframes apparition {
+  from {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+.carousel-caption h2 {
+    background: rgba(60, 31, 92, 0.85);
+    border-radius: 8px;
+    font-size: 1.4rem;
+    padding: 0.4rem;
+}
+
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+.carte {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.carte:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.prix {
+    color: var(--principal);
+    font-weight: bold;
+}
+
+
+.deux-colonnes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+.deux-colonnes img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+
+.carte img, .vignette img, .deux-colonnes img, .carousel-item img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+
+.vignette {
+    overflow: hidden;
+    border-radius: 12px;
+    text-align: center;
+}
+.vignette img {
+    width: 100%;
+    transition: transform 0.3s;
+}
+.vignette a {
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+}
+.vignette a:hover img {
+    transform: scale(1.08);
+}
+.question {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+}
+.question h2 {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+.question p {
+    margin: 0.8rem 0 0;
+}
+
+/* Tableau */
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+.tableau th, .tableau td {
+    padding: 0.8rem;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+.tableau thead th {
+    background: var(--principal);
+    color: #fff;
+}
+.tableau tbody tr:hover {
+    background: #ffe0db;
+}
+
+
+.formulaire label {
+    display: block;
+    margin-top: 0.8rem;
+}
+.formulaire input, .formulaire select, .formulaire textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+.formulaire input:focus, .formulaire select:focus, .formulaire textarea:focus {
+    outline: 2px solid var(--accent);
+}
+.formulaire fieldset {
+    margin-bottom: 1rem;
+}
+.formulaire button {
+    margin-top: 1rem;
+    margin-right: 0.5rem;
+}
+
+.pied {
+    background: var(--principal);
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+}
+.pied p {
+    margin: 0;
+}
+
+
+@media (max-width: 768px) {
+  .entete {
+      justify-content: center;
+      padding: 0.8rem;
+      position: static;
+  }
+  .deux-colonnes {
+      grid-template-columns: 1fr;
+  }
+  .tableau thead {
+      display: none;
+  }
+  .tableau tr, .tableau td {
+      display: block;
+  }
+  .tableau td::before {
+      content: attr(data-label) " : ";
+      font-weight: bold;
+  }
+}
+.video {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.banniere {
+    text-align: center;
+    color: #fff;
+    padding: 5rem 1rem;
+    background:
+        linear-gradient(rgba(60, 31, 92, 0.6), rgba(60, 31, 92, 0.6)),
+        url("../images/Sidi_Bou_Said_09.jpg") center / cover;
+}
+.banniere-galerie {
+    background:
+        linear-gradient(rgba(60, 31, 92, 0.6), rgba(60, 31, 92, 0.6)),
+        url("../images/Douz_palm_oasis.jpg") center / cover;
+}
+
+.vignette {
+    background: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.vignette:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+.vignette a,
+.vignette a:hover {
+    border-radius: 0;
+}
+.vignette img {
+    height: 220px;
+    object-fit: cover;
+}
+.vignette figcaption {
+    padding: 0.8rem;
+    font-weight: bold;
+    color: var(--principal);
+}

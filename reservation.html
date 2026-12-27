@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation - Safarly</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <a class="logo" href="index.html">Safarly</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="reservation.html" class="actif" aria-current="page">Réservation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="conteneur etroit">
+            <h1>Réserver un séjour</h1>
+            <div class="alert alert-info alert-dismissible fade show" role="alert">
+                Site de démonstration : aucune réservation n'est enregistrée.
+                <button type="button" class="close" data-dismiss="alert" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+            </div>
+            <form class="formulaire" action="confirmation.html" method="get">
+                <fieldset>
+                    <legend>Vos coordonnées</legend>
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" required>
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </fieldset>
+                <fieldset>
+                    <legend>Votre séjour</legend>
+                    <label for="destination">Destination</label>
+                        <select id="destination" name="destination">
+                        <option>Sidi Bou Saïd (hôtel)</option>
+                        <option>Aïn Draham (hôtel)</option>
+                        <option>Douz (camping)</option>
+                    </select>
+                    <label for="depart">Date de départ</label>
+                    <input type="date" id="depart" name="depart" required>
+                    <label for="personnes">Nombre de personnes</label>
+                    <input type="number" id="personnes" name="personnes" min="1" max="10" value="2">
+                </fieldset>
+                <button type="submit" class="btn btn-primary">Envoyer</button>
+                <button type="reset" class="btn btn-outline-secondary">Effacer</button>
+            </form>
+        </section>
+    </main>
+    <footer class="pied">
+        <p>&copy; 2026 Safarly - Projet étudiant, agence fictive</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

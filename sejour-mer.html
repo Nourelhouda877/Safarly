@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Séjour Sidi Bou Saïd - Safarly</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <a class="logo" href="index.html">Safarly</a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="destinations.html" class="actif" aria-current="page">Destinations</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article class="conteneur deux-colonnes">
+            <figure>
+                <img src="images/Sidi_Bou_Said_02.jpg" alt="Paysage : Sidi Bou Saïd">
+                <figcaption>La Vue de Sidi Bou Saïd</figcaption>
+            </figure>
+            <section>
+                <h1>Sidi Bou Saïd, 5 jours</h1>
+                <p><strong>650 DT</strong> par personne, petit-déjeuner inclus.</p>
+                <h2>Programme</h2>
+                <ol>
+                    <li>Arrivée et installation</li>
+                    <li>Journée à la plage</li>
+                    <li>Sortie en bateau</li>
+                    <li>Visite du village blanc et bleu</li>
+                    <li>Départ</li>
+                </ol>
+                <button type="button" class="btn btn-info" data-toggle="modal" data-target="#conditions">Conditions d'annulation</button>
+                <a href="reservation.html" class="btn btn-primary">Réserver</a>
+            </section>
+        </article>
+        <section class="conteneur">
+            <h2>Hébergement : hôtel</h2>
+            <p>Chambre double avec salle de bain dans un hôtel proche du village.</p>
+            <h2>Ce qui est inclus</h2>
+            <ul>
+                <li>4 nuits à l'hôtel</li>
+                <li>Petit-déjeuner chaque matin</li>
+                <li>Sortie en bateau</li>
+                <li>Visite guidée du village</li>
+            </ul>
+            <h2>Non inclus</h2>
+            <p>Le transport jusqu'à la destination, les déjeuners et les dîners.</p>
+            <h2>Meilleure période</h2>
+            <p>Printemps et été</p>
+            <h2>À mettre dans la valise</h2>
+            <p>Chapeau, crème solaire et chaussures confortables.</p>
+            <h2>En photos</h2>
+            <div class="grille">
+                <figure class="vignette">
+                    <img src="images/Sidi_Bou_Said_09.jpg" alt="Sidi Bou Saïd">
+                    <figcaption>Sidi Bou Saïd</figcaption>
+                </figure>
+                <figure class="vignette">
+                    <img src="images/Sidi_Bou_Said_001.jpg" alt="Sidi Bou Saïd">
+                    <figcaption>Sidi Bou Saïd</figcaption>
+                </figure>
+                <figure class="vignette">
+                    <img src="images/Sidi_Bou_Said10.jpg" alt="Sidi Bou Saïd">
+                    <figcaption>Sidi Bou Saïd</figcaption>
+                </figure>
+            </div>
+        </section>
+        <div class="modal fade" id="conditions" tabindex="-1" role="dialog" aria-labelledby="titre-conditions" aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title h5" id="titre-conditions">Conditions d'annulation</h2>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Fermer"><span aria-hidden="true">&times;</span></button>
+                    </div>
+                    <div class="modal-body">Annulation gratuite jusqu'à 7 jours avant le départ (exemple fictif).</div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="pied">
+        <p>&copy; 2026 Safarly - Projet étudiant, agence fictive</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
