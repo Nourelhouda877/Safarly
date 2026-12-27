@@ -3,6 +3,8 @@
 Site statique de réservation de voyages (agence fictive).
 Projet individuel réalisé par Nour elhouda Berhouma ING-3-J-G.
 
+**Lien GitHub :** https://github.com/Nourelhouda877/Safarly
+
 Ouvrir `index.html`. Une connexion Internet est nécessaire pour charger Bootstrap 4.6.2.
 
 ## Composants Bootstrap utilisés
